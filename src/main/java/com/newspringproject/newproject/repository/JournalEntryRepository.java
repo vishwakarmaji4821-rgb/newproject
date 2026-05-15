@@ -1,0 +1,10 @@
+package com.newspringproject.newproject.repository;
+
+
+import com.newspringproject.newproject.entity.JournalEntry;
+import org.springframework.data.mongodb.repository.MongoRepository;
+
+public interface JournalEntryRepository extends MongoRepository<JournalEntry, String> {
+
+    }
+
