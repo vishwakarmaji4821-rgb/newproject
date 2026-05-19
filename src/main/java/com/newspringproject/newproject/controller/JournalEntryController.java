@@ -20,8 +20,6 @@ public class JournalEntryController {
     @Autowired
     private JournalEntryService service;
 
-
-
     @Autowired
     private UserService userService;
 
